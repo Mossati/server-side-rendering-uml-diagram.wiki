@@ -7,4 +7,4 @@ Bij de index pagina GET je alle huizen die in je favoriete lijst staan en je heb
 
 Voor de detail pagina is er alleen een GET om alle informatie op te halen van het aangeklikt huis.
 
-![image](https://github.com/Mossati/server-side-rendering-uml-diagram/assets/47789542/c2ed3185-53a8-48e6-8663-e781874e4f16)
+![image](https://github.com/Mossati/server-side-rendering-uml-diagram/assets/47789542/38a91834-7383-4b52-8965-4660e2f6f45a)
