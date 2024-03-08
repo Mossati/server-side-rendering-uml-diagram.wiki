@@ -1,7 +1,9 @@
 # UML Diagram
 Ik heb een UML Diagram gemaakt voor de opdrachtgever Funda.
-De sitemap toont aan dat er twee pagina's komen, de index pagina is waar de lijst in staat met alle gedeelde favoriete huizen en de detail
-pagina toont de aangeklikt huis' gegevens.
+De sitemap toont aan dat er drie pagina's komen:
+* de index pagina is waar de lijst in staat met alle huizen.
+* de favorieten pagina heeft alle gedeelde favorieten huizen.
+* de detail pagina laat de gegevens zien van het aangeklikte huis.
 
 Bij de index pagina GET je alle huizen die in je favoriete lijst staan en je hebt ook een POST waarbij je nieuwe huizen kan toevoegen of nieuwe leden aan de groep.
 
